@@ -122,3 +122,5 @@ Suggested next steps (issues to fix): `edges` implementation, implement `backend
 - Ali Hussain
 - Muhammad Talha — https://github.com/Muhammad-Talha-25k2500
 
+## License
+MIT, see [LICENSE](LICENSE).
